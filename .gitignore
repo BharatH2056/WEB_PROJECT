@@ -1,0 +1,14 @@
+app/local.php
+*.log
+.env
+app/*.sqlite*
+app/photos/
+.env.*
+*.pem
+*.key
+*.sqlite*
+*.sql.gz
+*.zip
+.vercel/
+.netlify/
+__pycache__/
