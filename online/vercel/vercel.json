@@ -1,0 +1,22 @@
+{
+  "builds": [
+    {
+      "src": "api/index.php",
+      "use": "vercel-php@0.8.0",
+      "config": {
+        "includeFiles": [
+          "app/**"
+        ]
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/",
+      "dest": "/api/index.php"
+    }
+  ],
+  "regions": [
+    "sin1"
+  ]
+}
