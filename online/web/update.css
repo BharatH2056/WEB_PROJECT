@@ -1,0 +1,70 @@
+.pageTitle{display:flex;align-items:center;gap:18px;justify-content:space-between;flex-wrap:wrap;margin:0 0 26px}
+.pageTitle h1{margin:0;font-size:clamp(36px,3.8vw,50px)}
+.pageTitle .btn.secondary,.adLayout .secondary{border:1px solid var(--border);color:var(--blue)}
+.adBanner{background:#ffecb5 url(campus.png) right 61%/62% auto no-repeat;border-radius:20px;overflow:hidden;color:#091333}
+.adBanner>div{padding:34px 4%;background:linear-gradient(90deg,#fff2c9 0%,#ffedb6 40%,#ffedb6dc 49%,transparent 68%)}
+.adBanner h2{font:700 clamp(32px,3.5vw,48px)/1.06 var(--serif);letter-spacing:-.045em;margin:15px 0 9px;max-width:60%;overflow-wrap:anywhere}
+.adBanner p{color:#17203d;max-width:52%;font-size:18px;font-weight:600}
+.adMeta,.adBanner .badge,.feeReg,.feeTag,.person,.receipt,.portraitTools,.photoButtons{display:flex;align-items:center;gap:10px}
+.adMeta{margin-top:12px;flex-wrap:wrap;font-size:15px}.adBanner .badge{display:inline-flex;gap:6px;padding:5px 11px;border-radius:24px;border:1px solid #0001}
+.adBanner .Approved{background:#d3f4d9;color:#115937}
+.adLayout,.moneyLayout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:22px;margin:25px 0 36px}
+.adLayout .panel,.moneyLayout .panel,.ledger{padding:28px;border:1px solid var(--rule);border-radius:17px;background:var(--panel)}
+.adLayout h2,.moneyLayout h2,.ledger h2{font-size:23px;margin:0}
+.person{margin:22px 0;border-bottom:1px solid var(--rule);padding-bottom:20px;gap:16px;overflow-wrap:anywhere}
+.person .initial,.portraitTools .initial{height:60px;width:60px;flex:none;font-size:24px}
+.person strong{font-size:19px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:19px;overflow-wrap:anywhere}
+.facts strong{display:block;font-size:15px;margin-top:3px}.adLayout .actions{justify-content:start;margin:26px 0 0}
+.adLayout .actions a{flex:1;white-space:nowrap}
+.timeline{margin:25px 0}
+.timeline>div{padding-left:50px;position:relative}
+.timeline>div+div{margin-top:23px}
+.timeline>div:first-child:before{content:"";width:2px;position:absolute;top:32px;left:16px;height:calc(100% - 7px);background:var(--rule)}
+.timeline i{position:absolute;left:0;top:0;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;font-style:normal;font-weight:700}
+.timeline i:not([class]){background:var(--light);color:var(--blue)}
+.remarks{padding:15px 19px;background:var(--sub);border-left:3px solid var(--blue);border-radius:0 9px 9px 0;overflow-wrap:anywhere}
+.remarks p{margin-top:5px;color:var(--ink);font-size:15px}
+.historyLink{display:inline-block;margin-top:21px}
+.feeReg{font-size:15px;color:var(--gray)}
+.moneyLayout{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.moneyLayout .money{display:flex;flex-direction:column;justify-content:center;padding:32px 36px;background:linear-gradient(115deg,#082dbb 25%,#00228d)}
+.money:before{background-size:54% auto;opacity:.5}
+.money .sectionTitle{justify-content:start}.money .feeTag{font-size:13px;gap:5px;background:#d2f7e3;color:#074427;border-radius:25px;padding:4px 11px}
+.money h3{font-size:21px;font-weight:500}
+.money strong{font-size:clamp(44px,4.2vw,62px);margin:14px 0 8px;overflow-wrap:anywhere}
+.money p{color:white;font-size:15px;margin:0 0 26px;max-width:80%}
+.money .bar{height:11px;width:65%;margin-bottom:10px}
+.money>span{font-size:15px}
+.breakdown>div{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--rule);padding:11px 0}
+.breakdown h2{margin-bottom:8px}.breakdown>div:last-of-type{border:0;font-size:18px}
+.breakdown>div span{color:var(--gray)}.breakdown .btn{margin-top:10px;width:100%}
+.ledger .records{margin:10px 0 0}
+.ledger .tools{margin:18px 0}.ledger .tools select{display:none}
+.ledger .tools input,.ledger button:not(.sort){font-size:14px;padding:10px 14px}
+.ledger .tools input{max-width:320px}.ledger .pager{font-size:13px}.receipt{gap:5px}
+.ledger .badge{border-radius:20px;padding-inline:12px}
+.portraitTools{padding:18px 21px;border:1px solid var(--rule);border-radius:14px;background:var(--sub);margin:20px 0;flex-wrap:wrap;gap:15px}
+.photoInfo{margin-right:auto}.photoButtons{flex-wrap:wrap}.photoButtons button{font-size:15px}
+#photoError,#cropError{color:var(--ink);background:var(--peach);padding:9px;width:100%}
+#photoError:empty,#cropError:empty{display:none}
+#cropper p{font-size:15px}
+#crop{width:min(100%,320px);display:block;margin:18px auto;cursor:move;touch-action:none;border-radius:12px}
+#zoom{accent-color:var(--blue);padding:3px 0}#cropper small{margin:10px 0}
+.idbody .initial{aspect-ratio:1}
+@media(max-width:850px){.moneyLayout,.adLayout{grid-template-columns:100%;gap:15px}.adBanner p{font-size:16px}.adBanner{background-size:cover}.adBanner>div{background:linear-gradient(90deg,#ffefbd 25%,#ffedb6dd 49%,transparent 81%)}}
+@media(max-width:620px){
+.pageTitle{gap:12px;margin-bottom:15px}.pageTitle .btn{font-size:14px;padding:9px}
+.adBanner{background-size:100% auto;background-position:right bottom}
+.adBanner>div{padding:20px 18px 37vw;background:linear-gradient(180deg,#ffedbb calc(100% - 39vw),transparent calc(100% - 23vw))}
+.adBanner h2,.adBanner p{max-width:100%}.adMeta{font-size:13px;gap:6px}
+.adLayout .panel,.moneyLayout .panel,.ledger,.moneyLayout .money{padding:18px}
+.moneyLayout,.adLayout{margin:16px 0}.facts{gap:13px;grid-template-columns:100%}.adLayout .actions a{font-size:14px}
+.money .bar{width:75%}.money h3{font-size:17px}.ledger .tools input{width:100%}.photoButtons button{font-size:14px}
+.ledger .scroll{border:none}.ledger table,.ledger tbody{display:block}
+.ledger thead{display:none}.ledger tr{display:grid;grid-template-columns:1fr auto;padding:10px 0;border-top:1px solid var(--rule);gap:4px}
+.ledger tbody td{padding:3px 0;white-space:normal;border:0;overflow-wrap:anywhere}
+.ledger td:nth-child(1),.ledger td:nth-child(2),.ledger td:nth-child(3){grid-column:1}
+.ledger td:nth-child(4){grid-column:2;grid-row:1}.ledger td:nth-child(5){grid-column:2;grid-row:2}.ledger td:nth-child(6){grid-column:2;grid-row:3}
+.ledger td:nth-child(2),.ledger td:nth-child(3){color:var(--gray);font-size:13px}
+}
