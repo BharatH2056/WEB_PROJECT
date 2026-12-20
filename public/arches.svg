@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260">
+<defs><path id="arch" d="M0 0V-83C0-138 47-138 47-83V0M7 0V-82C7-130 47-127 47-83M7-74H47M7-64H47M15-74V-64M23-74V-64M31-74V-64M39-74V-64M-4-85H4M44-85H51"/>
+<path id="bush" d="M0 0q-9-12 4-19q-1-17 19-16q10-16 21-5q17-12 20 6q18-4 17 11q19 10 1 23zM19-19q1-10 11-8M53-16q4-10 12-4"/></defs>
+<g stroke="#e6f0ff" stroke-width="1.4" fill="none" stroke-linejoin="round">
+<g transform="matrix(1,-.35,0,1,151,215)"><path d="M0 0V-143H218M0-135H220M0-128H220M88-143V-161H218M95-161V-179H218M100-179V-188H218M0 0H220M-4 5H220M-10 10H220M-16 15H220M-22 20H220M-28 25H220M-34 30H220"/><use href="#arch" x="10"/><use href="#arch" x="70"/><use href="#arch" x="130"/><use href="#arch" x="190"/></g>
+<path d="M151 215 123 200V88L151 72M123 95l28-15M155 71Q136 53 128 45M146 72Q138 54 108 51M106 53q-12 13-19 2q-21 8-18-9q-21-7-6-15q-4-18 17-13q5-13 19-5q17-12 25 1q20-9 19 8q19 1 15 14q14 11-4 15q-11 11-21-1M80 40q-4-8 6-9M119 32q3-10 12-4"/>
+<use href="#bush" x="87" y="216"/><use href="#bush" x="52" y="246"/><use href="#bush" x="240" y="218"/><use href="#bush" x="307" y="189"/><use href="#bush" x="160" y="256"/><path d="M0 255H360M8 248H100M255 238H360"/>
+</g></svg>
